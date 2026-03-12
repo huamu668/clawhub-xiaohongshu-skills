@@ -1,0 +1,20 @@
+{
+  "ownerId": "white0dew",
+  "slug": "xiaohongshu-skills",
+  "version": "1.0.0",
+  "publishedAt": 1771777713337,
+  "platform": "xiaohongshu",
+  "language": "zh-CN",
+  "features": [
+    "auto-publish",
+    "auto-comment",
+    "content-search",
+    "multi-account",
+    "data-export"
+  ],
+  "requirements": {
+    "python": ">=3.10",
+    "chrome": "required",
+    "os": "Windows"
+  }
+}
